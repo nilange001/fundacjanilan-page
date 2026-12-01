@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+    <title>Wesprzyj Fundację NILAN</title>
+    <meta name="description" content="Wesprzyj Fundację NILAN. Twoja pomoc wspierze młodzież w kryzysie życiowym i psychicznym. Nawet najmniejsza kwota ma znaczenie.">
+    <meta name="keywords" content="wsparcie, darowizna, fundacja NILAN, pomoc, przelew bankowy">
+    <meta name="author" content="Fundacja NILAN">
+    <link rel="canonical" href="https://fundacjanilan.pl/pomagam.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/styles.css?v=25">
+    <style>
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.1); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            10%, 30% { transform: scale(0.95); }
+            20%, 40% { transform: scale(1.05); }
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        [data-animate] {
+            animation: slideInUp 0.6s ease-out;
+        }
+        
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Background -->
+    <div class="background-container"></div>
+    <div class="gradient-mesh">
+        <div class="gradient-orb-1"></div>
+        <div class="gradient-orb-2"></div>
+        <div class="gradient-orb-3"></div>
+        <div class="gradient-orb-4"></div>
+    </div>
+    
+    <div class="floating-shapes">
+        <div class="shape-1"></div>
+        <div class="shape-2"></div>
+        <div class="shape-3"></div>
+        <div class="shape-4"></div>
+        <div class="shape-5"></div>
+        <div class="shape-6"></div>
+        <div class="floating-dot-1"></div>
+        <div class="floating-dot-2"></div>
+        <div class="floating-dot-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="navbar-brand">
+                    <img src="pliki/logo.svg" alt="Logo Fundacji NILAN" class="brand-icon">
+                    <span class="brand-text">Fundacja NILAN</span>
+                </a>
+                
+                <div class="navbar-menu desktop">
+                    <a href="index.html" class="nav-link">
+                        <span>Strona główna</span>
+                    </a>
+                    <a href="o-nas.html" class="nav-link">
+                        <span>O Nas</span>
+                    </a>
+                    <a href="aktualnosci.html" class="nav-link">
+                        <span>Aktualności</span>
+                    </a>
+                    <a href="dokumenty.html" class="nav-link">
+                        <span>Dokumenty</span>
+                    </a>
+                    <a href="sponsorzy.html" class="nav-link">
+                        <span>Partnerzy</span>
+                    </a>
+                    <a href="pomagam.html" class="nav-link active">
+                        <span>Pomagam</span>
+                    </a>
+                    <a href="kontakt.html" class="nav-link">
+                        <span>Kontakt</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-button" aria-label="Otwórz menu" aria-expanded="false">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h18M3 6h18M3 18h18"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="mobile-menu">
+                <div class="mobile-menu-items">
+                    <a href="index.html" class="mobile-nav-link">Strona główna</a>
+                    <a href="o-nas.html" class="mobile-nav-link">O Nas</a>
+                    <a href="aktualnosci.html" class="mobile-nav-link">Aktualności</a>
+                    <a href="dokumenty.html" class="mobile-nav-link">Dokumenty</a>
+                    <a href="sponsorzy.html" class="mobile-nav-link">Sponsorzy</a>
+                    <a href="pomagam.html" class="mobile-nav-link active">Pomagam</a>
+                    <a href="kontakt.html" class="mobile-nav-link">Kontakt</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero" data-animate>
+                <div class="hero-content">
+                    <div class="badge animate-scale-in">
+                        💗 Razem poprawiamy życie młodych ludzi
+                    </div>
+                    <h1 class="hero-title" style="font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.1; margin-bottom: 1.5rem;">
+                        Każda kwota<br>ma <span style="background: linear-gradient(135deg, #e11d48, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">znaczenie</span>
+                    </h1>
+                    <p class="hero-subtitle" style="font-size: clamp(1.125rem, 3vw, 1.375rem); max-width: 48rem; margin: 0 auto;">
+                        Twoje wsparcie ratuje życie
+                    </p>
+                </div>
+            </section>
+
+            <!-- Support Options Section -->
+            <section data-animate style="margin-top: 2rem;">
+                <div class="text-center" style="margin-bottom: 2.5rem;">
+                    <h2 style="font-size: clamp(2rem, 6vw, 3rem); font-weight: 800; color: #be123c; margin-bottom: 1rem; line-height: 1.2;">
+                        Wybierz sposób wsparcia
+                    </h2>
+                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.2rem); color: #881337; opacity: 0.85; max-width: 42rem; margin: 0 auto;">
+                        Dostępne są różne formy wsparcia – wybierz tę, która jest dla Ciebie najwygodniejsza
+                    </p>
+                </div>
+
+                <!-- Payment Methods Grid -->
+                <div style="display: grid; gap: 2rem; margin-bottom: 4rem;">
+                    
+                    <!-- Online Payments Row -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 2rem;">
+                        
+                        <!-- Bank Transfer Card -->
+                        <div class="card hover-card" style="background: linear-gradient(135deg, #fff, #fff1f2); border: 2px solid rgba(225, 29, 72, 0.15); border-radius: 1.5rem; padding: 2rem; position: relative; overflow: hidden; box-shadow: 0 10px 40px -10px rgba(225, 29, 72, 0.15); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 60px -10px rgba(225, 29, 72, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 40px -10px rgba(225, 29, 72, 0.15)'">
+                            <!-- Decorative elements -->
+                            <div style="position: absolute; top: -60px; right: -60px; width: 180px; height: 180px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.08), rgba(217, 70, 239, 0.08)); border-radius: 50%; filter: blur(40px);"></div>
+                            <div style="position: absolute; bottom: -40px; left: -40px; width: 140px; height: 140px; background: linear-gradient(135deg, rgba(225, 29, 72, 0.05), rgba(236, 72, 153, 0.05)); border-radius: 50%; filter: blur(30px);"></div>
+                            
+                            <div style="position: relative; z-index: 1;">
+                                <!-- Header -->
+                                <div style="margin-bottom: 1.5rem;">
+                                    <h3 style="font-size: clamp(1.5rem, 3.5vw, 1.75rem); font-weight: 800; color: #be123c; margin: 0 0 0.375rem; display: flex; align-items: center; gap: 0.75rem;">
+                                        <svg width="32" height="32" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" style="flex-shrink: 0;">
+                                            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                                            <line x1="2" y1="10" x2="22" y2="10"></line>
+                                        </svg>
+                                        Przelew bankowy
+                                    </h3>
+                                    <p style="color: #881337; opacity: 0.75; margin: 0; font-size: 0.95rem; font-weight: 500;">Tradycyjna forma wsparcia Fundacji</p>
+                                </div>
+
+                                <!-- Bank details -->
+                                <div style="display: grid; gap: 0.875rem;">
+                                    <div style="background: white; border-radius: 1rem; padding: 1.125rem; box-shadow: 0 4px 16px rgba(225, 29, 72, 0.08); border: 1px solid rgba(225, 29, 72, 0.1);">
+                                        <div style="display: flex; align-items: center; gap: 0.625rem; margin-bottom: 0.875rem;">
+                                            <span class="section-dot" aria-hidden="true"></span>
+                                            <h4 style="font-size: 0.95rem; font-weight: 700; color: #881337; margin: 0; text-transform: uppercase; letter-spacing: 0.5px;">Numer konta PKO BP</h4>
+                                        </div>
+                                        <div style="background: linear-gradient(135deg, #fff1f2, #fdf2f8); border-left: 4px solid #e11d48; padding: 1rem; border-radius: 0.75rem;">
+                                            <p class="bank-account-number" style="font-family: 'Courier New', monospace; font-size: clamp(0.8rem, 3.2vw, 1.05rem); font-weight: 800; color: #be123c; letter-spacing: 0.35px; margin: 0; white-space: nowrap; overflow-x: auto;">15 1020 1055 0000 9302 0715 4851</p>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: start; gap: 0.75rem; padding: 0.875rem; background: rgba(236, 72, 153, 0.04); border-radius: 0.75rem;">
+                                        <svg width="20" height="20" fill="#10b981" viewBox="0 0 24 24" style="flex-shrink: 0; margin-top: 2px;">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <div>
+                                            <div style="color: #881337; font-size: 0.925rem; font-weight: 700; margin-bottom: 0.125rem;">Tytuł przelewu</div>
+                                            <div style="color: #881337; font-size: 0.825rem; opacity: 0.7;">Darowizna na cele statutowe Fundacji NILAN, NIP: 5291866674</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: start; gap: 0.75rem; padding: 0.875rem; background: rgba(236, 72, 153, 0.04); border-radius: 0.75rem;">
+                                        <svg width="20" height="20" fill="#10b981" viewBox="0 0 24 24" style="flex-shrink: 0; margin-top: 2px;">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <div>
+                                            <div style="color: #881337; font-size: 0.925rem; font-weight: 700; margin-bottom: 0.125rem;">Bez pośredników</div>
+                                            <div style="color: #881337; font-size: 0.825rem; opacity: 0.7;">Całe Twoje wsparcia trafia bezpośrednio do Fundacji</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: start; gap: 0.75rem; padding: 0.875rem; background: rgba(236, 72, 153, 0.04); border-radius: 0.75rem;">
+                                        <svg width="20" height="20" fill="#10b981" viewBox="0 0 24 24" style="flex-shrink: 0; margin-top: 2px;">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <div>
+                                            <div style="color: #881337; font-size: 0.925rem; font-weight: 700; margin-bottom: 0.125rem;">Bezpieczny i prosty proces</div>
+                                            <div style="color: #881337; font-size: 0.825rem; opacity: 0.7;">Standardowy przelew z banku lub aplikacji</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FaniMani Card -->
+                        <div class="card hover-card" style="background: linear-gradient(135deg, #fff, #fdf2f8); border: 2px solid rgba(236, 72, 153, 0.15); border-radius: 1.5rem; padding: 2rem; position: relative; overflow: hidden; box-shadow: 0 10px 40px -10px rgba(236, 72, 153, 0.15); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 60px -10px rgba(236, 72, 153, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 40px -10px rgba(236, 72, 153, 0.15)'">
+                            <div style="position: absolute; top: -60px; right: -60px; width: 180px; height: 180px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.08), rgba(244, 114, 182, 0.08)); border-radius: 50%; filter: blur(40px);"></div>
+                            <div style="position: absolute; bottom: -40px; left: -40px; width: 140px; height: 140px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.05), rgba(251, 146, 60, 0.05)); border-radius: 50%; filter: blur(30px);"></div>
+                            
+                            <div style="position: relative; z-index: 1;">
+                                <div style="margin-bottom: 1.5rem;">
+                                    <h3 style="font-size: clamp(1.5rem, 3.5vw, 1.75rem); font-weight: 800; color: #be185d; margin: 0 0 0.375rem; display: flex; align-items: center; gap: 0.75rem;">
+                                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink: 0;">
+                                            <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="#be185d" stroke-width="2"/>
+                                            <path d="M8 12H16M12 8V16" stroke="#be185d" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                        FaniMani.pl
+                                    </h3>
+                                    <p style="color: #9d174d; opacity: 0.75; margin: 0; font-size: 0.95rem; font-weight: 500;">Wspieraj nas bez dodatkowych kosztów</p>
+                                </div>
+
+                                <div style="background: white; border-radius: 1rem; padding: 1.25rem; margin-bottom: 1.5rem; box-shadow: 0 4px 16px rgba(236, 72, 153, 0.08); border: 1px solid rgba(236, 72, 153, 0.1);">
+                                    <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 0.75rem;">
+                                        <img src="pliki/logo-fanimani.svg" alt="FaniMani" style="max-width: 180px; height: auto; display: block;" onerror="this.style.display='none'; this.parentNode.innerHTML='<div style=\'font-size: 1.3rem; font-weight: 800; color: #be185d;\'>FaniMani.pl</div>'" />
+                                    </div>
+                                    <p style="margin: 0; color: #9d174d; font-size: 0.9rem; line-height: 1.6; text-align: center;">
+                                        Zbieraj punkty i wspieraj Fundację NILAN podczas Twoich codziennych zakupów online, bez dodatkowych kosztów dla Ciebie.
+                                    </p>
+                                </div>
+
+                                <div style="display: grid; gap: 0.875rem;">
+                                    <div style="display: flex; align-items: start; gap: 0.75rem; padding: 0.875rem; background: rgba(236, 72, 153, 0.04); border-radius: 0.75rem;">
+                                        <svg width="20" height="20" fill="#10b981" viewBox="0 0 24 24" style="flex-shrink: 0; margin-top: 2px;">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <div>
+                                            <div style="color: #9d174d; font-size: 0.925rem; font-weight: 700; margin-bottom: 0.125rem;">Zakupy w Allegro, Booking, Empik, Castorama oraz ponad 1800 innych sklepach</div>
+                                            <div style="color: #9d174d; font-size: 0.825rem; opacity: 0.7;">Wspierasz nas podczas swoich codziennych transakcji</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: start; gap: 0.75rem; padding: 0.875rem; background: rgba(236, 72, 153, 0.04); border-radius: 0.75rem;">
+                                        <svg width="20" height="20" fill="#10b981" viewBox="0 0 24 24" style="flex-shrink: 0; margin-top: 2px;">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <div>
+                                            <div style="color: #9d174d; font-size: 0.925rem; font-weight: 700; margin-bottom: 0.125rem;">Brak dodatkowych kosztów</div>
+                                            <div style="color: #9d174d; font-size: 0.825rem; opacity: 0.7;">Nie płacisz więcej za swoje zakupy - to sprzedawca dzieli się marżą z nami</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Thank You Section -->
+            <section class="section" data-animate>
+                <div class="card" style="background: linear-gradient(135deg, #e11d48 0%, #ec4899 50%, #d946ef 100%); backdrop-filter: blur(12px); padding: clamp(3rem, 6vw, 4rem) clamp(2rem, 4vw, 3rem); text-align: center; position: relative; overflow: hidden; border-radius: 2rem; box-shadow: 0 20px 60px -10px rgba(225, 29, 72, 0.4);">
+                    <!-- Animated background elements -->
+                    <div style="position: absolute; top: -100px; left: -100px; width: 300px; height: 300px; background: rgba(255, 255, 255, 0.1); border-radius: 50%; filter: blur(80px); animation: float 6s ease-in-out infinite;"></div>
+                    <div style="position: absolute; bottom: -100px; right: -100px; width: 300px; height: 300px; background: rgba(255, 255, 255, 0.1); border-radius: 50%; filter: blur(80px); animation: float 8s ease-in-out infinite;"></div>
+                    <div style="position: absolute; top: 50%; left: 50%; width: 200px; height: 200px; background: rgba(255, 255, 255, 0.05); border-radius: 50%; filter: blur(60px); transform: translate(-50%, -50%);"></div>
+                    
+                    <div style="position: relative; z-index: 1;">
+                        <!-- Icon -->
+                        <div style="width: clamp(5rem, 12vw, 6.5rem); height: clamp(5rem, 12vw, 6.5rem); margin: 0 auto 2rem; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(10px); border-radius: 50%; border: 3px solid rgba(255, 255, 255, 0.3); animation: heartbeat 2s ease-in-out infinite;">
+                            <svg width="clamp(40, 10vw, 56)" height="clamp(40, 10vw, 56)" fill="white" viewBox="0 0 24 24">
+                                <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        
+                        <!-- Content -->
+                        <h2 style="font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 900; color: white; margin-bottom: 1.25rem; line-height: 1.1; text-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);">
+                            Dziękujemy z całego serca!
+                        </h2>
+                        <p style="font-size: clamp(1.125rem, 3vw, 1.375rem); color: white; opacity: 0.95; max-width: 48rem; margin: 0 auto; line-height: 1.8; padding: 0 1rem; font-weight: 500;">
+                            Każda wpłata, bez względu na kwotę, ma ogromne znaczenie. <br>Dzięki Tobie możemy <strong>realnie pomagać</strong> młodym ludziom w najtrudniejszych momentach ich życia.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact CTA -->
+            <section class="section" data-animate>
+                <div style="background: linear-gradient(135deg, rgba(255, 241, 242, 0.6), rgba(253, 242, 248, 0.6)); backdrop-filter: blur(10px); border-radius: 2rem; padding: clamp(2.5rem, 5vw, 3.5rem) clamp(2rem, 4vw, 3rem); text-align: center; border: 2px solid rgba(225, 29, 72, 0.15); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -60px; right: -60px; width: 200px; height: 200px; background: linear-gradient(135deg, rgba(225, 29, 72, 0.1), rgba(236, 72, 153, 0.1)); border-radius: 50%; filter: blur(50px);"></div>
+                    
+                    <div style="position: relative; z-index: 1;">
+                        <div style="width: 4rem; height: 4rem; margin: 0 auto 1.5rem; background: linear-gradient(135deg, #e11d48, #ec4899); border-radius: 1.25rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px -8px rgba(225, 29, 72, 0.4);">
+                            <svg width="32" height="32" fill="white" stroke="white" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: clamp(1.75rem, 4.5vw, 2.25rem); font-weight: 800; color: #be123c; margin-bottom: 1.125rem; line-height: 1.2;">
+                            Masz pytania?
+                        </h3>
+                        <p style="font-size: clamp(1.05rem, 2.5vw, 1.2rem); color: #881337; opacity: 0.85; margin-bottom: 2rem; padding: 0 1rem; max-width: 36rem; margin-left: auto; margin-right: auto;">
+                            Chętnie odpowiemy na wszystkie pytania dotyczące tego co robimy 
+                        </p>
+                        <a href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 1.125rem 2.5rem; font-size: 1.1rem; font-weight: 700; text-decoration: none; color: white; background: linear-gradient(135deg, #e11d48, #ec4899); border-radius: 1.25rem; transition: all 0.3s ease; box-shadow: 0 10px 30px -8px rgba(225, 29, 72, 0.4); border: none;" onmouseover="this.style.transform='translateY(-2px) scale(1.02)'; this.style.boxShadow='0 15px 40px -8px rgba(225, 29, 72, 0.5)'" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 30px -8px rgba(225, 29, 72, 0.4)'">
+                            <span>Skontaktuj się z nami</span>
+                            <svg width="20" height="20" fill="none" stroke="white" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <h3>Fundacja NILAN</h3>
+                        <p>
+                            Wspieramy młodzież w kryzysie życiowym i psychicznym. Nie oceniamy, my rozumiemy i pomagamy.
+                        </p>
+                        <div style="margin-top: 1rem; font-size: 0.875rem; line-height: 1.6;">
+                            <p style="margin: 0;">NIP: 5291866674</p>
+                            <p style="margin: 0;">REGON: 543844737</p>
+                            <p style="margin: 0;">KRS: 0001220375</p>
+                            <p style="margin: 0;">Konto bankowe PKO BP: 15 1020 1055 0000 9302 0715 4851</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontakt</h4>
+                        <div>
+                            <p>Fundacja NILAN</p>
+                            <p>ul. Prosta 16</p>
+                            <p>05-825 Grodzisk Mazowiecki</p>
+                            <p style="margin-top: 0.75rem;">Tel.: (+48) 667 446 382</p>
+                            <p>Mail: kontakt@fundacjanilan.pl</p>
+                            <p style="font-size: 0.875rem;">e-Doręczenia: AE:PL-49717-10443-RRTJR-32</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Przydatne linki</h4>
+                        <div class="footer-links">
+                            <a href="dokumenty.html" class="footer-link">Dokumenty</a>
+                            <a href="kontakt.html" class="footer-link">Kontakt</a>
+                        </div>
+                        <div class="footer-social-wrapper">
+                            <span>Jesteśmy również tutaj</span>
+                            <a href="https://www.facebook.com/profile.php?id=61586668077548" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook Fundacji NILAN">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    © 2026 Fundacja NILAN. Wszelkie prawa zastrzeżone.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=3" defer></script>
+</body>
+</html>
